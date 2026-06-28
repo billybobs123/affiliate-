@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Healthy Aging & Strength Guide</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#f4f7f9;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#0c7b4f,#28a745);
+    color:white;
+    padding:80px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:20px;
+    max-width:700px;
+    margin:auto;
+}
+
+.hero-btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:16px 32px;
+    background:white;
+    color:#0c7b4f;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:8px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    padding:30px;
+}
+
+.card h2{
+    color:#0c7b4f;
+    margin-bottom:15px;
+}
+
+.card p{
+    margin-bottom:20px;
+}
+
+.button{
+    display:inline-block;
+    background:#28a745;
+    color:white;
+    text-decoration:none;
+    padding:14px 22px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.features{
+    margin-top:70px;
+}
+
+.features h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.features ul{
+    max-width:700px;
+    margin:auto;
+    font-size:18px;
+}
+
+.features li{
+    margin-bottom:12px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+    margin-top:60px;
+}
+
+footer p{
+    max-width:900px;
+    margin:auto;
+    font-size:14px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<h1>Feel Stronger. Stay Active. Age Better.</h1>
+
+<p>
+Discover supplements designed to support muscle health, circulation, and healthy aging so you can keep doing the things you love.
+</p>
+
+<a class="hero-btn" href="#products">Explore Our Recommendations</a>
+
+</header>
+
+<div class="container">
+
+<div id="products" class="products">
+
+<div class="card">
+
+<h2>Advanced Amino Formula</h2>
+
+<p>
+Maintaining muscle becomes more challenging as we age. This product is designed to support healthy muscle maintenance and help you stay active.*
+</p>
+
+<ul>
+<li>Supports muscle health*</li>
+<li>Designed for healthy aging*</li>
+<li>Easy daily routine</li>
+</ul>
+
+<br>
+
+<a class="button"
+href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#aff=billybob123445"
+target="_blank"
+rel="nofollow sponsored">
+Learn More
+</a>
+
+</div>
+
+<div class="card">
+
+<h2>Nitric Oxide Support</h2>
+
+<p>
+Healthy circulation plays an important role in overall wellness. Learn about this nitric oxide supplement formulated to support healthy blood flow and vitality.*
+</p>
+
+<ul>
+<li>Supports healthy circulation*</li>
+<li>Promotes an active lifestyle*</li>
+<li>Designed for adults seeking healthy aging support*</li>
+</ul>
+
+<br>
+
+<a class="button"
+href="https://www.advancedbionutritionals.com/DS24/Nitric-Oxide-Supplements/Superhuman-At-70/HD.htm#aff=billybob123445"
+target="_blank"
+rel="nofollow sponsored">
+View Product
+</a>
+
+</div>
+
+</div>
+
+<div class="features">
+
+<h2>Why We Recommend These Products</h2>
+
+<ul>
+<li>✔ Focus on healthy aging and maintaining an active lifestyle.</li>
+<li>✔ Carefully selected wellness products.</li>
+<li>✔ Easy to learn more through the official product pages.</li>
+<li>✔ Designed to complement a healthy lifestyle—not replace medical care.</li>
+</ul>
+
+</div>
+
+</div>
+
+<footer>
+
+<h3>Affiliate Disclosure</h3>
+
+<p>
+This website contains affiliate links. If you purchase a product through one of these links, we may earn a commission at no additional cost to you.
+</p>
+
+<br>
+
+<p>
+*Statements regarding dietary supplements have not been evaluated by the U.S. Food and Drug Administration. These products are not intended to diagnose, treat, cure, or prevent any disease.
+</p>
+
+</footer>
+
+</body>
+</html>
